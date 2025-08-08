@@ -1,0 +1,2 @@
+uvicorn app:app --reload #backend 
+another terminal streamlit run app.py

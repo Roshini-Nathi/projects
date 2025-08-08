@@ -1,0 +1,14 @@
+streamlit
+pymongo
+scikit-learn
+pandas
+python-dotenv
+streamlit
+pymongo
+python-dotenv
+joblib
+scikit-learn
+numpy
+google-generativeai
+PyMuPDF
+python-docx

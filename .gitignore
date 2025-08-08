@@ -1,0 +1,17 @@
+# Ignore all virtual environments
+venv/
+**/venv/
+
+# Python bytecode
+*.pyc
+__pycache__/
+
+# Environment files
+.env
+
+# SQLite database files
+*.sqlite3
+
+# System files
+.DS_Store
+Thumbs.db
